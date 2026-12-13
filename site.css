@@ -1,0 +1,40 @@
+/* Overrides on top of Editorial (HTML5 UP). Fonts are system fonts so the
+   offline file looks the same with no network. Accent moved from the stock
+   coral to a brick red. */
+body, input, select, textarea { font-family: Georgia, "Times New Roman", serif; font-size: 15pt; line-height: 1.7; color: #3a3a3a; }
+h1, h2, h3, h4, h5, h6, #header .logo, #menu, .claim strong, .argument strong { font-family: "Trebuchet MS", "Segoe UI", Helvetica, Arial, sans-serif; }
+h1 { font-size: 2.4em; line-height: 1.2; }
+h2 { font-size: 1.45em; margin-top: 1.6em; }
+h3 { font-size: 1.1em; text-transform: uppercase; letter-spacing: 0.08em; color: #8a2f20; }
+a { color: #8a2f20; border-bottom-color: rgba(138, 47, 32, 0.35); }
+a:hover { color: #8a2f20 !important; border-bottom-color: transparent; }
+header.major h1, header.major h2 { border-bottom-color: #8a2f20; }
+#header .logo strong { color: #8a2f20; }
+#header .byline { margin-left: auto; font-family: "Trebuchet MS", "Segoe UI", Helvetica, Arial, sans-serif; font-size: 0.75em; letter-spacing: 0.1em; text-transform: uppercase; color: #777; }
+#menu ul li a.active { color: #8a2f20 !important; font-weight: bold; }
+#sidebar { background: #f3efe8; }
+#main > .inner { max-width: 68em; }
+
+.claim { background: #f6f1e7; border-left: 5px solid #8a2f20; padding: 1em 1.4em; font-size: 1.15em; margin-bottom: 2em; }
+.argument { border-top: 2px solid #ddd; margin-top: 2.5em; padding-top: 1.4em; font-size: 1.1em; }
+
+.photos { display: flex; gap: 1.5em; margin: 0 0 2em; flex-wrap: wrap; }
+.photo { flex: 1 1 18em; margin: 0; }
+.photo img { width: 100%; height: auto; display: block; border-radius: 3px; }
+.photo figcaption { font-size: 0.72em; line-height: 1.5; color: #666; margin-top: 0.5em; font-family: "Trebuchet MS", "Segoe UI", Helvetica, Arial, sans-serif; }
+.photos:not(.two) .photo { flex: 0 1 100%; }
+.photos:not(.two) .photo img { max-height: 32em; width: auto; max-width: 100%; margin: 0 auto; }
+
+.source { margin-bottom: 1.8em; }
+.source .cite { margin-bottom: 0.4em; padding-left: 2.5em; text-indent: -2.5em; }
+.source .annot { padding-left: 2.5em; font-size: 0.92em; color: #555; margin-bottom: 0; }
+table td, table th { font-size: 0.8em; }
+
+@media screen and (max-width: 736px) {
+  body, input, select, textarea { font-size: 13pt; }
+  #header .byline { display: none; }
+  .photos { flex-direction: column; }
+}
+.source .cite, .source .annot, figcaption { overflow-wrap: anywhere; }
+.table-wrapper { overflow-x: auto; }
+.photos.two .photo img { max-height: 26em; width: auto; max-width: 100%; margin: 0 auto; }
